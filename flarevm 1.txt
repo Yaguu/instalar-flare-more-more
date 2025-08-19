@@ -1,0 +1,8 @@
+wget https://aka.ms/Microsoft.VCLibs.x64.14.00.Desktop.appx -usebasicparsing -o VCLibs.appx
+https://github.com/microsoft/terminal/releases/download/v1.15.3465.0/Microsoft.WindowsTerminal_Win10_1.15.3465.0_8wekyb3d8bbwe.msixbundle -UseBasicParsing -o winterminal.msixbundle
+Add-AppxPackage [C:\path\to\downloaded\VCLibs.appx]
+Add-AppxPackage [C:\path\to\downloaded\winterminal.msixbundle]
+(New-Object net.webclient).DownloadFile('https://raw.githubusercontent.com/mandiant/flare-vm/main/install.ps1',"$([Environment]::GetFolderPath("Desktop"))\install.ps1")
+Unblock-File .\install.ps1
+Set-ExecutionPolicy Unrestricted
+.\install.ps1
